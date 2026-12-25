@@ -1,0 +1,112 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001516 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c1/sub-CHO-20230622-c1_obj-gpw0d1_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c1/sub-CHO-20230622-c1_obj-1feubye_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c1/sub-CHO-20230622-c1_obj-s0u3qr_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c1/sub-CHO-20230622-c1_obj-qzmi9i_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c1/sub-CHO-20230622-c1_obj-ax0dv4_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c10/sub-CHO-20230622-c10_obj-1m8xmmx_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c10/sub-CHO-20230622-c10_obj-1bgnlcn_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c10/sub-CHO-20230622-c10_obj-bl8igx_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c1/sub-CHO-20230622-c1_obj-w88x0h_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c10/sub-CHO-20230622-c10_obj-gtdrcw_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c10/sub-CHO-20230622-c10_obj-px5vss_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c11/sub-CHO-20230622-c11_obj-180b7hf_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c10/sub-CHO-20230622-c10_obj-rt5hsa_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c11/sub-CHO-20230622-c11_obj-1w251nm_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c11/sub-CHO-20230622-c11_obj-3doyto_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c11/sub-CHO-20230622-c11_obj-f5guuw_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c11/sub-CHO-20230622-c11_obj-iddpuz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c11/sub-CHO-20230622-c11_obj-rowyyj_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c12/sub-CHO-20230622-c12_obj-1n5vd8g_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c12/sub-CHO-20230622-c12_obj-2osi2p_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c12/sub-CHO-20230622-c12_obj-1v1o0cs_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c12/sub-CHO-20230622-c12_obj-f9yysy_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c12/sub-CHO-20230622-c12_obj-kbmjn9_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c2/sub-CHO-20230622-c2_obj-11xlcvo_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c2/sub-CHO-20230622-c2_obj-3e1g3k_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c12/sub-CHO-20230622-c12_obj-y38moo_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c2/sub-CHO-20230622-c2_obj-6qr7o8_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c2/sub-CHO-20230622-c2_obj-wwyqbe_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c3/sub-CHO-20230622-c3_obj-1owcgaz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c2/sub-CHO-20230622-c2_obj-yl9j6p_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c2/sub-CHO-20230622-c2_obj-yyw7j9_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c3/sub-CHO-20230622-c3_obj-1tpidng_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c3/sub-CHO-20230622-c3_obj-gbv0dr_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c3/sub-CHO-20230622-c3_obj-qdm00p_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c3/sub-CHO-20230622-c3_obj-mdftyl_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c3/sub-CHO-20230622-c3_obj-qx27va_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c4/sub-CHO-20230622-c4_obj-12hggbu_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c4/sub-CHO-20230622-c4_obj-172judi_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c4/sub-CHO-20230622-c4_obj-47os8k_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c4/sub-CHO-20230622-c4_obj-3qn8cx_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c4/sub-CHO-20230622-c4_obj-1nfsxch_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c4/sub-CHO-20230622-c4_obj-6uiz4y_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c5/sub-CHO-20230622-c5_obj-19n5lsm_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c5/sub-CHO-20230622-c5_obj-6ht1l_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c5/sub-CHO-20230622-c5_obj-oxzax1_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c5/sub-CHO-20230622-c5_obj-1r37bth_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c5/sub-CHO-20230622-c5_obj-sbhk2a_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c6/sub-CHO-20230622-c6_obj-4hpi97_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c5/sub-CHO-20230622-c5_obj-smk5sf_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c6/sub-CHO-20230622-c6_obj-9yoqgt_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c6/sub-CHO-20230622-c6_obj-e2zlks_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c6/sub-CHO-20230622-c6_obj-mwzubu_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c6/sub-CHO-20230622-c6_obj-1bvoy13_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c7/sub-CHO-20230622-c7_obj-1i8s22x_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c6/sub-CHO-20230622-c6_obj-1id0so9_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c7/sub-CHO-20230622-c7_obj-46uhjw_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c7/sub-CHO-20230622-c7_obj-1wndust_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c7/sub-CHO-20230622-c7_obj-4k8942_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c7/sub-CHO-20230622-c7_obj-v286g5_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c7/sub-CHO-20230622-c7_obj-hcqa7g_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c8/sub-CHO-20230622-c8_obj-12y7sk8_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c8/sub-CHO-20230622-c8_obj-1iqsp91_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c8/sub-CHO-20230622-c8_obj-1xpsjc2_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c8/sub-CHO-20230622-c8_obj-1rgf4gz_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c8/sub-CHO-20230622-c8_obj-1ryix3e_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c8/sub-CHO-20230622-c8_obj-opza8x_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c9/sub-CHO-20230622-c9_obj-12pwh4e_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c9/sub-CHO-20230622-c9_obj-13ifzaa_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c9/sub-CHO-20230622-c9_obj-1ce9xrf_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c9/sub-CHO-20230622-c9_obj-1w5z7rg_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c9/sub-CHO-20230622-c9_obj-oznhyb_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001516/sub-CHO-20230622-c9/sub-CHO-20230622-c9_obj-krvh8k_image.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 72)
+Registered 72 of 72 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001516 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 0
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/001516/001516/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001516/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
